@@ -1,0 +1,15 @@
+Recursion Tree Analysis for T(n) = T(n/2) + n
+
+n	T(n)	T(n)/n
+------------------------------
+2	3	1.50
+4	7	1.75
+8	15	1.88
+16	31	1.94
+32	63	1.97
+64	127	1.98
+
+Observation:
+The ratio T(n)/n approaches 2.
+Hence, T(n) grows linearly.
+Time Complexity: O(n)
